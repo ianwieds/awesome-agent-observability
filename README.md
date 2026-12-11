@@ -87,6 +87,7 @@ An agent run is a chain of model calls, tool calls and handoffs, so finding out 
 - [Raindrop](https://www.raindrop.ai) - Watches real user conversations for silent agent failures and alerts on them.
 - [Respan](https://www.respan.ai) - Platform, formerly Keywords AI, that routes LLM calls and monitors and evaluates agent runs.
 - [Traceloop](https://www.traceloop.com) - Hosted backend from the OpenLLMetry team that monitors LLM traces and quality.
+- [Uncoil](https://uncoil.dev) - Traces agent runs with cost and failure tracking, TypeScript and Python SDKs, EU region, free tier.
 
 ## Monitoring and cloud vendors
 
