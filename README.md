@@ -81,6 +81,7 @@ An agent run is a chain of model calls, tool calls and handoffs, so finding out 
 - [HoneyHive](https://www.honeyhive.ai) - Traces, monitors and evaluates agents running in production.
 - [LangSmith](https://www.langchain.com/langsmith) - LangChain's hosted tracing and monitoring for agents, built with LangChain or not.
 - [Lunary](https://lunary.ai) - Logs LLM calls and conversations with cost, feedback and prompt versions.
+- [Noveum](https://noveum.ai/en/solutions/ai-agent-monitoring) - Traces voice and chat agents in production and scores each run with evaluation scorers.
 - [Openlayer](https://www.openlayer.com) - Monitors and tests AI systems in production for teams in regulated industries.
 - [Portkey](https://portkey.ai/features/observability) - Logs, traces and cost analytics for every request that goes through Portkey's gateway.
 - [PromptLayer](https://www.promptlayer.com) - Prompt registry that logs each request and traces agent runs in production.
